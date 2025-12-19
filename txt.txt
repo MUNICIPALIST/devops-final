@@ -1,0 +1,815 @@
+Вопрос 1:
+According to the provided material, what is the primary reason the Build, Release, Run phases must remain strictly separated in an application’s deployment process?
+
+Ответ:
+Separating build, release, and run ensures consistent, traceable deployments, enables predictable rollbacks, and prevents runtime failures caused by missing dependencies or on-the-fly asset compilation.
+
+--------------------------------------------------------------------------------
+
+Вопрос 2:
+According to the text, how should software engineers treat open-source contributions and maintainers?
+
+Ответ:
+Respect contributors, give back improvements to the community, and avoid betraying trust.
+
+--------------------------------------------------------------------------------
+
+Вопрос 3:
+According to the text, what best describes the modern "full stack" development approach?
+
+Ответ:
+It emphasizes teams of T-shaped developers who understand both technology and business to deliver complete solutions quickly.
+
+--------------------------------------------------------------------------------
+
+Вопрос 4:
+According to the text, what is a key element of an effective run book for handling incidents?
+
+Ответ:
+It should provide detailed step-by-step procedures, contact paths, and escalation instructions so responders can act correctly under pressure.
+
+--------------------------------------------------------------------------------
+
+Вопрос 5:
+According to the text, what is a key ethical consideration when collecting user data?
+
+Ответ:
+Only collect data that is necessary and meaningful, minimizing risk to users.
+
+--------------------------------------------------------------------------------
+
+Вопрос 6:
+According to the text, what is a key practice for effective monitoring and logging in a production system?
+
+Ответ:
+Separate logs by concern, capture sufficient context for errors, and set meaningful metrics and alerts to detect issues early.
+
+--------------------------------------------------------------------------------
+
+Вопрос 7:
+According to the text, what is a key realization experienced developers come to understand about their work?
+
+Ответ:
+Building the right thing for the user is more important than merely building the thing right.
+
+--------------------------------------------------------------------------------
+
+Вопрос 8:
+According to the text, what is one key characteristic of a well-defined user story?
+
+Ответ:
+It follows the INVEST principles: Independent, Negotiable, Valuable, Estimatable, Small, and Testable.
+
+--------------------------------------------------------------------------------
+
+Вопрос 9:
+According to the text, what is one major criticism of Scrum mentioned in the passage?
+
+Ответ:
+That by discarding the technical aspects of Extreme Programming (XP), Scrum has resulted in a weaker process.
+
+--------------------------------------------------------------------------------
+
+Вопрос 10:
+According to the text, what is the main purpose of a retrospective in agile teams?
+
+Ответ:
+To reflect on the team's recent work, identify what went well and what went wrong, and define actions for improvement.
+
+--------------------------------------------------------------------------------
+
+Вопрос 11:
+According to the text, what is the main purpose of the discovery phase in agile projects?
+
+Ответ:
+To understand the problem space and identify common themes before jumping to solutions.
+
+--------------------------------------------------------------------------------
+
+Вопрос 12:
+In the MVC architecture, where should most of the business logic ideally reside?
+
+Ответ:
+The model, because it contains the core business logic and data structures.
+
+--------------------------------------------------------------------------------
+
+Вопрос 13:
+What does the STRIDE mnemonic in threat modelling help identify?
+
+Ответ:
+Common types of security threats such as spoofing, tampering, and information disclosure
+
+--------------------------------------------------------------------------------
+
+Вопрос 14:
+What does the “Durable” property in ACID transactions ensure for a database?
+
+Ответ:
+Once a transaction is committed, its changes remain even if the server is restarted or crashes.
+
+--------------------------------------------------------------------------------
+
+Вопрос 15:
+What does the “Durable” property in ACID(Atomicity Consistency Isolation Durability) transactions ensure for a database?
+
+Ответ:
+Once a transaction is committed, its changes remain even if the server is restarted or crashes.
+
+--------------------------------------------------------------------------------
+
+Вопрос 16:
+What ic tho main gnal af Infarmatian Arahitanturo in iicor ovnorionno docion?
+
+Ответ:
+To ensure that every component and piece of content is logically structured and placed where users expect to find it, minimizing ambiguity and improving usability.
+
+--------------------------------------------------------------------------------
+
+Вопрос 17:
+What is a common approach to managing reusable UI components on a website to balance performance and maintainability?
+
+Ответ:
+Bundle the styles and scripts for all components into single CSS and JavaScript files that are cached and reused.
+
+--------------------------------------------------------------------------------
+
+Вопрос 18:
+What is a common approach to managing reusable Ul components on a website to balance performance and maintainability?
+
+Ответ:
+Bundle the styles and scripts for all components into single CSS and JavaScript files that are cached and reused.
+
+--------------------------------------------------------------------------------
+
+Вопрос 19:
+What is a common pattern to handle API interactions and failures in an application?
+
+Ответ:
+Use a dedicated module to centralize API handling, including error reporting and caching.
+
+--------------------------------------------------------------------------------
+
+Вопрос 20:
+What is a common purpose of front-end build tools like Webpack, Gulp, or Grunt?
+
+Ответ:
+To process source files into a final build, including tasks like transpiling, concatenating, and minimizing code.
+
+--------------------------------------------------------------------------------
+
+Вопрос 21:
+What is a common purpose of using an API gateway in front of your services?
+
+Ответ:
+To centralize authentication and authorization checks for multiple services.
+
+--------------------------------------------------------------------------------
+
+Вопрос 22:
+What is a key benefit of applying DevOps practices with automation and feature flags?
+
+Ответ:
+Teams can deploy smaller, more frequent changes, reducing risk and speeding up delivery.
+
+--------------------------------------------------------------------------------
+
+Вопрос 23:
+What is a key consideration when introducing dependencies or libraries into a web application?
+
+Ответ:
+You should assess their security impact, maintain updates, and verify that they are actively maintained.
+
+--------------------------------------------------------------------------------
+
+Вопрос 24:
+What is a key difference between auto-generation and tree transformation techniques for building HTML server-side?
+
+Ответ:
+Auto-generation creates HTML automatically, often with limited control, while tree transformation converts content or templates directly into an HTML tree.
+
+--------------------------------------------------------------------------------
+
+Вопрос 25:
+What is a key difference between PaaS and IaaS in DevOps infrastructure?
+
+Ответ:
+PaaS offers simplicity with abstracted resources, while IaaS provides more control but exposes underlying complexity.
+
+--------------------------------------------------------------------------------
+
+Вопрос 26:
+What is a key principle of managing codebases and dependencies according to the 12-factor app methodology?
+
+Ответ:
+Each service should have a single codebase in version control and explicitly declare its dependencies.
+
+--------------------------------------------------------------------------------
+
+Вопрос 27:
+What is a primary goal of systems architecture when designing a system?
+
+Ответ:
+To provide a structure that effectively solves problems while remaining flexible for future changes.
+
+--------------------------------------------------------------------------------
+
+Вопрос 28:
+What is a recommended alternative to using an Enterprise Service Bus (ESB) for backend component communication?
+
+Ответ:
+Using standard approaches like message queues and REST to maintain flexibility and avoid vendor lock-in.
+
+--------------------------------------------------------------------------------
+
+Вопрос 29:
+What is a recommended approach to improve security and scalability in web applications?
+
+Ответ:
+Separate applications based on trusted and untrusted actions, and build each application to be stateless.
+
+--------------------------------------------------------------------------------
+
+Вопрос 30:
+What is an important consideration when choosing technologies for an individual component in a larger system?
+
+Ответ:
+Use languages and frameworks that are already in use in other components to reduce context switching and increase team efficiency.
+
+--------------------------------------------------------------------------------
+
+Вопрос 31:
+What is considered the most reliable method for verifying the visual appearance of a web page?
+
+Ответ:
+The human eye is the best tool to verify the look and feel of a web page.
+
+--------------------------------------------------------------------------------
+
+Вопрос 32:
+What is considered the “golden rule” when handling user input in web applications?
+
+Ответ:
+Validate input from users and sanitize output before displaying it
+
+--------------------------------------------------------------------------------
+
+Вопрос 33:
+What is the key difference between Continuous Delivery and Continuous Deployment?
+
+Ответ:
+In Continuous Delivery, every commit is ready for production, while in Continuous Deployment, every commit is automatically deployed to production.
+
+--------------------------------------------------------------------------------
+
+Вопрос 34:
+What is the main advantage of using REST over SOAP for web APIs?
+
+Ответ:
+REST reuses standard HTTP mechanisms, making requests simpler without special libraries.
+
+--------------------------------------------------------------------------------
+
+Вопрос 35:
+What is the main benefit of encrypting data in your application before storing it in a database?
+
+Ответ:
+It ensures the database never sees the unencrypted data, requiring both database and key access to view the information.
+
+--------------------------------------------------------------------------------
+
+Вопрос 36:
+What is the main difference between continuous delivery and continuous deployment?
+
+Ответ:
+Continuous delivery ensures changes are ready for release, while continuous deployment automatically releases every change to production.
+
+--------------------------------------------------------------------------------
+
+Вопрос 37:
+What is the main goal of Information Architecture in user experience design?
+
+Ответ:
+To ensure that every component and piece of content is logically structured and placed where users expect to find it, minimizing ambiguity and improving usability.
+
+--------------------------------------------------------------------------------
+
+Вопрос 38:
+What is the main principle of executing an app as one or more stateless processes?
+
+Ответ:
+The app must not store state locally and rely on an attached backing store for data.
+
+--------------------------------------------------------------------------------
+
+Вопрос 39:
+What is the main principle of progressive enhancement in web development?
+
+Ответ:
+Start with a basic, functional HTML document that works for everyone, and layer additional functionality (CSS, JavaScript) on top.
+
+--------------------------------------------------------------------------------
+
+Вопрос 40:
+What is the main purpose of a "Three Amigos" session in Behavior-Driven Development (BDD)?
+
+Ответ:
+To create a shared understanding between product representatives, developers, and testers to define acceptance criteria or executable specifications.
+
+--------------------------------------------------------------------------------
+
+Вопрос 41:
+What is the main purpose of a run book?
+
+Ответ:
+To provide a clear set of actions and checklists for responding to alerts or incidents, reducing errors under pressure.
+
+--------------------------------------------------------------------------------
+
+Вопрос 42:
+What is the main purpose of conducting user testing with prototypes rather than finished products?
+
+Ответ:
+To identify usability issues and validate design assumptions early, before the cost of fixing them becomes too high.
+
+--------------------------------------------------------------------------------
+
+Вопрос 43:
+What is the main purpose of function level access control in web applications?
+
+Ответ:
+To enforce fine-grained security by validating on the server side that every request matches the user's allowed actions and prevents any bypass attempts.
+
+--------------------------------------------------------------------------------
+
+Вопрос 44:
+What is the main purpose of refactoring in software development?
+
+Ответ:
+To improve the internal structure of code without changing its functionality or interface.
+
+--------------------------------------------------------------------------------
+
+Вопрос 45:
+What is the main purpose of salting a password hash in web applications?
+
+Ответ:
+To strengthen password security by appending a secret and unique random string to each hash, slowing attackers and preventing reuse of identical hashes across accounts.
+
+--------------------------------------------------------------------------------
+
+Вопрос 46:
+What is the main purpose of Test-Driven Development (TDD)?
+
+Ответ:
+To use tests to drive the design of your code, not just to generate test coverage.
+
+--------------------------------------------------------------------------------
+
+Вопрос 47:
+What is the main purpose of the daily standup in Scrum?
+
+Ответ:
+To allow the team to share progress, plans, and blockers in a short, focused meeting.
+
+--------------------------------------------------------------------------------
+
+Вопрос 48:
+What is the main purpose of using a “screen-reader-only” technique such as the modern .sr-only CSS class?
+
+Ответ:
+It hides text visually while keeping it accessible to assistive tools that rely on the DOM.
+
+--------------------------------------------------------------------------------
+
+Вопрос 49:
+What is the main purpose of using story points in Agile estimation?
+
+Ответ:
+To represent the relative size and complexity of a story compared to others in the same backlog.
+
+--------------------------------------------------------------------------------
+
+Вопрос 50:
+What is the main purpose of using tools like Vagrant or containers for development environments?
+
+Ответ:
+They allow developers to create reproducible environments that match production as closely as possible.
+
+--------------------------------------------------------------------------------
+
+Вопрос 51:
+What is the main purpose of work-in-progress (WIP) limits in Kanban?
+
+Ответ:
+To maintain team efficiency by reducing context-switching and preventing overload.
+
+--------------------------------------------------------------------------------
+
+Вопрос 52:
+What is the main reason developers need to understand the CSS box model when implementing UX designs?
+
+Ответ:
+To accurately translate a designer's specifications for margins, padding, and overall element size into a consistent and visually correct layout.
+
+--------------------------------------------------------------------------------
+
+Вопрос 53:
+What is the primary focus of DevOps within a full stack team?
+
+Ответ:
+The team as a whole is responsible for how the software behaves in production and must address any issues that arise.
+
+--------------------------------------------------------------------------------
+
+Вопрос 54:
+What is the primary goal of Continuous Delivery (CD) in software development?
+
+Ответ:
+To minimize the time and friction required to move an idea from concept to production.
+
+--------------------------------------------------------------------------------
+
+Вопрос 55:
+What is the primary purpose of a brand book in UX design?
+
+Ответ:
+To define consistent visual and communication standards such as colors, typography, and tone, ensuring the brand's image is cohesive and aligned with its goals.
+
+--------------------------------------------------------------------------------
+
+Вопрос 56:
+What is the primary purpose of feature detection in progressive enhancement?
+
+Ответ:
+To enable certain functionality only when the corresponding feature exists in the browser.
+
+--------------------------------------------------------------------------------
+
+Вопрос 57:
+What is the primary purpose of function-level access control in web applications?
+
+Ответ:
+To verify user permissions on the server before executing specific actions
+
+--------------------------------------------------------------------------------
+
+Вопрос 58:
+What is the primary purpose of integration testing in software development?
+
+Ответ:
+To ensure that a group of modules interact together as expected using real instances of their dependencies.
+
+--------------------------------------------------------------------------------
+
+Вопрос 59:
+What is the primary purpose of monitoring in a DevOps environment?
+
+Ответ:
+To detect potential problems early through metrics and logs, allowing the team to respond before users are affected.
+
+--------------------------------------------------------------------------------
+
+Вопрос 60:
+What is the primary purpose of programmatically restoring focus after an interactive element is removed from the DOM?
+
+Ответ:
+It prevents unexpected focus loss that would otherwise send keyboard users back to the top of the page.
+
+--------------------------------------------------------------------------------
+
+Вопрос 61:
+What is the primary purpose of responsive web design (RWD)?
+
+Ответ:
+To design a web page that adapts itself to the capabilities of different devices.
+
+--------------------------------------------------------------------------------
+
+Вопрос 62:
+What is the primary purpose of the BEM (Block Element Modifier) methodology in CSS?
+
+Ответ:
+BEM provides a structured naming scheme to organize CSS classes, reduce duplication, and manage namespaces effectively.
+
+--------------------------------------------------------------------------------
+
+Вопрос 63:
+What is the primary purpose of the BFF( Backends-For-Frontends) pattern in API design?
+
+Ответ:
+To simplify front-end interactions with a complex back-end API while adding validation and security.
+
+--------------------------------------------------------------------------------
+
+Вопрос 64:
+What is the primary purpose of using ARIA(Accessible Rich Internet Applications) roles when standard HTML elements cannot express the required behavior or structure?
+
+Ответ:
+They provide assistive technologies with semantic meaning that native HTML cannot convey in complex custom components.
+
+--------------------------------------------------------------------------------
+
+Вопрос 65:
+What is the purpose of the “stale-while-revalidate” caching strategy in API clients?
+
+Ответ:
+Serve stale cache items while refreshing the cache in the background to reduce load.
+
+--------------------------------------------------------------------------------
+
+Вопрос 66:
+What is the recommended approach for deploying code in a 12-factor application?
+
+Ответ:
+Deploy a packaged version of the app rather than checking out source code directly on the server.
+
+--------------------------------------------------------------------------------
+
+Вопрос 67:
+What is the recommended approach to handle data storage in an application to avoid multiple components introducing inconsistent rules and data?
+
+Ответ:
+Encapsulate the data store behind a dedicated service that implements validation and exposes a consistent API.
+
+--------------------------------------------------------------------------------
+
+Вопрос 68:
+What is the recommended way to handle secrets like API keys or passwords in a web application?
+
+Ответ:
+Keep them separate from source code, restrict access to a need-to-know basis, and rotate them regularly.
+
+--------------------------------------------------------------------------------
+
+Вопрос 69:
+When designing an API, which of the following is the most recommended approach for handling client errors such as invalid requests?
+
+Ответ:
+Return a structured JSON error message detailing the validation issues.
+
+--------------------------------------------------------------------------------
+
+Вопрос 70:
+When designing an API, why is it important to consider both authentication and authorization?
+
+Ответ:
+To verify the user’s identity and ensure they have permission to perform requested actions.
+
+--------------------------------------------------------------------------------
+
+Вопрос 71:
+When designing for mobile devices with high-DPI ("retina") screens, which of the following is the most important for a designer to consider?
+
+Ответ:
+CSS pixels, because responsive design dimensions are based on them, not physical display pixels.
+
+--------------------------------------------------------------------------------
+
+Вопрос 72:
+Which HTTP method is typically used to partially update a resource without replacing its entire content?
+
+Ответ:
+PATCH allows updating only specific fields of a resource without sending the full content.
+
+--------------------------------------------------------------------------------
+
+Вопрос 73:
+Which HTTP status code indicates that a request has succeeded and the server has returned the expected response?
+
+Ответ:
+200 OK indicates the request was successful and the response contains the expected data.
+
+--------------------------------------------------------------------------------
+
+Вопрос 74:
+Which of the following best describes a robust database backup strategy?
+
+Ответ:
+Using both replication for real-time recovery and periodic database dumps for protection against all types of data loss.
+
+--------------------------------------------------------------------------------
+
+Вопрос 75:
+Which of the following best describes the CSS selector .article ing + p?
+
+Ответ:
+It selects the p element that immediately follows an ing inside an element with class article.
+
+--------------------------------------------------------------------------------
+
+Вопрос 76:
+Which of the following best describes the CSS selector article img + p?
+
+Ответ:
+It selects the element that immediately follows an inside an element with class article.
+
+--------------------------------------------------------------------------------
+
+Вопрос 77:
+Which statement best describes the purpose of Behavior- Driven Development (BDD)?
+
+Ответ:
+BDD ensures a shared understanding between developers, testers, and product representatives using higher-level specifications.
+
+--------------------------------------------------------------------------------
+
+Вопрос 78:
+Which statement best describes the purpose of Behavior-Driven Development (BDD)?
+
+Ответ:
+BDD ensures a shared understanding between developers, testers, and product representatives using higher-level specifications.
+
+--------------------------------------------------------------------------------
+
+Вопрос 79:
+Which statement best describes why accessibility should be integrated from the beginning of web development?
+
+Ответ:
+It prevents costly redesigns later by embedding inclusive principles into every feature.
+
+--------------------------------------------------------------------------------
+
+Вопрос 80:
+Which statement best explains what an injection attack is in web applications?
+
+Ответ:
+It occurs when untrusted input becomes mixed with trusted data and alters how a query or command is interpreted.
+
+--------------------------------------------------------------------------------
+
+Вопрос 81:
+Why are foreign key constraints crucial in relational systems?
+
+Ответ:
+Because they prevent inconsistent relationships and maintain data integrity
+
+--------------------------------------------------------------------------------
+
+Вопрос 82:
+Why are indexes important in databases when querying large datasets?
+
+Ответ:
+They allow the database to quickly locate records without scanning the entire table.
+
+--------------------------------------------------------------------------------
+
+Вопрос 83:
+Why did the WHATWG create its own version of the HTML standard, leading to the development of HTML5?
+
+Ответ:
+Because browser makers like Opera and Mozilla were frustrated with the slow progress of the W3C and wanted a more practical, evolving standard.
+
+--------------------------------------------------------------------------------
+
+Вопрос 84:
+Why do stateless applications scale horizontally more easily?
+
+Ответ:
+Because nodes can be added without replicating unique local session data
+
+--------------------------------------------------------------------------------
+
+Вопрос 85:
+Why is capacity planning essential before peak traffic events?
+
+Ответ:
+Because planning ensures the system can handle expected load without degradation
+
+--------------------------------------------------------------------------------
+
+Вопрос 86:
+Why is immutable infrastructure more reliable than mutable servers?
+
+Ответ:
+Because immutability eliminates configuration drift between deployments
+
+--------------------------------------------------------------------------------
+
+Вопрос 87:
+Why is it important to consider deployment early in the web application development process?
+
+Ответ:
+Because deployment constraints can affect design decisions like session storage and file handling.
+
+--------------------------------------------------------------------------------
+
+Вопрос 88:
+Why is it important to integrate security into the design and development of web applications?
+
+Ответ:
+Because a system is only as secure as its weakest point, requiring careful planning to prevent unauthorized access.
+
+--------------------------------------------------------------------------------
+
+Вопрос 89:
+Why is it important to keep development, staging, and production environments as close as possible?
+
+Ответ:
+Minimizing differences reduces environment-specific bugs and increases confidence in deployments.
+
+--------------------------------------------------------------------------------
+
+Вопрос 90:
+Why is it important to use both :hover and :focus pseudo-selectors when styling interactive elements?
+
+Ответ:
+It ensures that keyboard users receive the same visual cues as mouse users when an element is highlighted.
+
+--------------------------------------------------------------------------------
+
+Вопрос 91:
+Why is it important to validate input on the server side even if client-side validation is implemented?
+
+Ответ:
+Because a malicious user can bypass client-side checks and send data directly to the server
+
+--------------------------------------------------------------------------------
+
+Вопрос 92:
+Why is it recommended to separate user interactions into distinct components rather than grouping them all by concept?
+
+Ответ:
+Separating interactions allows each component to grow and change independently without introducing risks to unrelated parts of the system.
+
+--------------------------------------------------------------------------------
+
+Вопрос 93:
+Why is output encoding effective at preventing XSS attacks?
+
+Ответ:
+Because encoding neutralizes script injection by treating malicious input as text
+
+--------------------------------------------------------------------------------
+
+Вопрос 94:
+Why is string interpolation the most common method for creating templates in modern web frameworks?
+
+Ответ:
+It allows HTML templates to include placeholders that are replaced with dynamic content at render time, keeping structure and content separate.
+
+--------------------------------------------------------------------------------
+
+Вопрос 95:
+Why is versioning important when evolving an API over time?
+
+Ответ:
+Because versioning allows changes without breaking existing client integrations
+
+--------------------------------------------------------------------------------
+
+Вопрос 96:
+Why must alerts remain actionable rather than overly noisy?
+
+Ответ:
+Because actionable alerts let engineers focus on real issues instead of filtering distractions
+
+--------------------------------------------------------------------------------
+
+Вопрос 97:
+Why must staging environments closely mirror production?
+
+Ответ:
+Because similarity reduces unforeseen failures during real deployments
+
+--------------------------------------------------------------------------------
+
+Вопрос 98:
+Why should a web application treat backing services as attached resources?
+
+Ответ:
+To remain independent of service locations and access them via configuration
+
+--------------------------------------------------------------------------------
+
+Вопрос 99:
+Why should accessibility be considered from the start of a web development project?
+
+Ответ:
+Addressing accessibility early reduces rework and ensures all users can interact with the site effectively.
+
+--------------------------------------------------------------------------------
+
+Вопрос 100:
+Why should accessible components avoid relying solely on hover-based interactions?
+
+Ответ:
+Because hover actions exclude users on touch devices and keyboard-only navigation
+
+--------------------------------------------------------------------------------
+
+Вопрос 101:
+Why should an application treat backing services as attached resources?
+
+Ответ:
+Because separating backing services enables environments where services may move between hosts, be replaced with simulated failures, or run in third-party infrastructures while the application still uses only configuration-defined network endpoints.
+
+--------------------------------------------------------------------------------
+
+Вопрос 102:
+Why should error responses in APIs follow a predictable structure?
+
+Ответ:
+Because consistent formatting helps clients handle issues programmatically
+
+--------------------------------------------------------------------------------

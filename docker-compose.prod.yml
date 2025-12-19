@@ -1,0 +1,57 @@
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:16-alpine
+    container_name: tito-postgres-prod
+    environment:
+      POSTGRES_USER: tito
+      POSTGRES_PASSWORD: tito_secret
+      POSTGRES_DB: tito_db
+    volumes:
+      - postgres_prod_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tito -d tito_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - tito-prod-network
+    restart: unless-stopped
+
+  # Rust Backend API
+  backend:
+    image: municipalist/tito-backend:latest
+    container_name: tito-backend-prod
+    environment:
+      DATABASE_URL: postgres://tito:tito_secret@postgres:5432/tito_db
+      RUST_LOG: tito_backend=info,tower_http=info
+    # Внутренние порты для проксирования через ваш nginx
+    ports:
+      - "127.0.0.1:8090:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - tito-prod-network
+    restart: unless-stopped
+
+  # Rust/WASM Frontend with Nginx
+  frontend:
+    image: municipalist/tito-frontend:latest
+    container_name: tito-frontend-prod
+    # Внутренний порт для проксирования через ваш nginx
+    ports:
+      - "127.0.0.1:3000:80"
+    depends_on:
+      - backend
+    networks:
+      - tito-prod-network
+    restart: unless-stopped
+
+networks:
+  tito-prod-network:
+    driver: bridge
+
+volumes:
+  postgres_prod_data:

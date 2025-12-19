@@ -1,0 +1,16 @@
+[build]
+target = "index.html"
+dist = "dist"
+
+[watch]
+watch = ["src", "index.html", "styles.css"]
+
+[serve]
+address = "127.0.0.1"
+port = 8081
+open = false
+
+[[proxy]]
+rewrite = "/api/"
+backend = "http://localhost:8080/api/"
+

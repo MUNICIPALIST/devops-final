@@ -1,0 +1,15 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO card_reviews (card_id, ease_factor, interval_days, repetitions, next_review_at, created_at, updated_at) VALUES ($1, 2.5, 0, 0, $2, $2, $2)",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Uuid",
+        "Timestamptz"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "37f0fad0837d321f389a6878cdad0ef1f2962a8b29ecde718602b6c875684360"
+}

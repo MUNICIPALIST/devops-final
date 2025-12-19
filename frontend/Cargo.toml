@@ -1,0 +1,40 @@
+[package]
+name = "tito-frontend"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Leptos framework
+leptos = { version = "0.6", features = ["csr"] }
+leptos_router = { version = "0.6", features = ["csr"] }
+
+# HTTP client
+gloo-net = "0.5"
+gloo-timers = "0.3"
+
+# Serialization
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# Common types
+chrono = { workspace = true, features = ["wasmbind"] }
+uuid = { workspace = true, features = ["js"] }
+
+# Async
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+
+# Web APIs
+web-sys = { version = "0.3", features = ["Window", "Storage", "KeyboardEvent", "EventTarget"] }
+wasm-bindgen = "0.2"
+
+# Console logging for WASM
+console_error_panic_hook = "0.1"
+console_log = "1"
+log = "0.4"
+
+[dev-dependencies]
+wasm-bindgen-test = "0.3"

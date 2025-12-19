@@ -1,0 +1,26 @@
+# Build artifacts (large, not needed)
+target/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Git
+.git/
+.gitignore
+
+# Docs (not needed for build)
+*.md
+LICENSE
+
+# Misc
+*.log
+.DS_Store
+
+# Local development files
+run.sh
+bulk_insert_cards.sql
